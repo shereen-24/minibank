@@ -4,9 +4,9 @@ pipeline {
   triggers { pollSCM('* * * * *') }
 
   environment {
-    REPO                  = 'https://github.com/techwithbhavya/minibank.git'
+    REPO                  = 'https://github.com/shereen-24/minibank.git'
     AWS_DEFAULT_REGION    = 'us-east-1'
-    CLUSTER               = 'bank-00'
+    CLUSTER               = 'bank-cdk15-shereen'
     NAMESPACE             = 'minibank'
     AWS_ACCESS_KEY_ID     = credentials('aws-key')
     AWS_SECRET_ACCESS_KEY = credentials('aws-secret')
